@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hari Shanker Nayak | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">HSN<span>.</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>HELLO, I'M</h3>
+            <h1>HARI SHANKER NAYAK</h1>
+            <p>A passionate Developer & Programmer focused on building robust applications & responsive websites.</p>
+            <a href="#contact" class="btn">GET IN TOUCH</a>
+        </div>
+        <div class="hero-image-container">
+            <img src="./profile.jpeg" alt="Hari Shanker Nayak">
+        </div>
+    </section>
+
+    <div class="main-container">
+        
+        <section id="about" class="about">
+            <h2>ABOUT</h2>
+            <div class="about-text">
+                <p>I am a tech enthusiast who loves solving problems through code. Whether it's crafting structured web layouts or deep-diving into core algorithmic logic, I enjoy the process of turning ideas into functional software.</p>
+                <p>With a solid foundation in both frontend presentation and backend programming languages, I continuously strive to write clean, efficient, and maintainable code.</p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2>SKILLS</h2>
+            <ul class="skills-list">
+                <li><i class="fab fa-html5"></i> HTML</li>
+                <li><i class="fab fa-css3-alt"></i> CSS</li>
+                <li><i class="fab fa-python"></i> PYTHON</li>
+                <li><i class="fas fa-code"></i> C++</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-card">
+                <h2>CONTACT</h2>
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit" class="btn-submit">Submit Message</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Hari Shanker Nayak. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

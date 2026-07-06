@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 24px;
+    width: 320px;
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+}
+
+.calculator-screen {
+    width: 100%;
+    height: 75px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.25);
+    color: #fff;
+    text-align: right;
+    padding: 0 16px;
+    font-size: 2.3rem;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* 3-Column Grid Configuration */
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-gap: 12px;
+}
+
+button {
+    height: 65px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    font-size: 1.4rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.operator {
+    background-color: #5856d6;
+    color: white;
+}
+
+.operator:hover {
+    background-color: #4341b7;
+}
+
+.all-clear {
+    background-color: #ff453a;
+    color: white;
+}
+
+.all-clear:hover {
+    background-color: #d63328;
+}
+
+.equal-sign {
+    background-color: #30d158;
+    color: white;
+    grid-column: span 2; /* Stretches the equal sign over the remaining two columns */
+}
+
+.equal-sign:hover {
+    background-color: #24a843;
+}
