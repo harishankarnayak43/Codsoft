@@ -3,40 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3-Column Calculator</title>
+    <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="calculator">
-        <input type="text" class="calculator-screen" id="screen" disabled />
-        
-        <div class="calculator-keys">
-            <button type="button" class="all-clear" onclick="clearScreen()">AC</button>
-            <button type="button" class="operator" onclick="appendOperator('/')">&divide;</button>
-            <button type="button" class="operator" onclick="appendOperator('*')">&times;</button>
+<div class="calculator">
+    <input type="text" id="display" readonly>
 
-            <button type="button" onclick="appendNumber('7')">7</button>
-            <button type="button" onclick="appendNumber('8')">8</button>
-            <button type="button" onclick="appendNumber('9')">9</button>
+    <div class="buttons">
+        <button class="operator">C</button>
+        <button class="operator">DEL</button>
+        <button class="operator">%</button>
+        <button class="operator">/</button>
 
-            <button type="button" onclick="appendNumber('4')">4</button>
-            <button type="button" onclick="appendNumber('5')">5</button>
-            <button type="button" onclick="appendNumber('6')">6</button>
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button class="operator">*</button>
 
-            <button type="button" onclick="appendNumber('1')">1</button>
-            <button type="button" onclick="appendNumber('2')">2</button>
-            <button type="button" onclick="appendNumber('3')">3</button>
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button class="operator">-</button>
 
-            <button type="button" onclick="appendNumber('0')">0</button>
-            <button type="button" onclick="appendDecimal('.')">.</button>
-            <button type="button" class="operator" onclick="appendOperator('-')">-</button>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button class="operator">+</button>
 
-            <button type="button" class="operator" onclick="appendOperator('+')">+</button>
-            <button type="button" class="equal-sign" onclick="calculate()">=</button>
-        </div>
+        <button>00</button>
+        <button>0</button>
+        <button>.</button>
+        <button class="equal">=</button>
     </div>
+</div>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
+
 </body>
 </html>
